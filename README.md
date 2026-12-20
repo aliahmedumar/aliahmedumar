@@ -1,7 +1,11 @@
 <!-- Header (click → portfolio) -->
-<a href="https://aliahmed.work">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,60:8A6214,100:C08A1E&height=190&section=header&text=Ali%20Ahmed&fontSize=64&fontColor=FBF4E6&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Voice%20AI%20%26%20Agents&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="Ali Ahmed"/>
-</a>
+<h1 align="center">Ali Ahmed</h1>
+
+<p align="center">
+  <a href="https://aliahmed.work">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=C08A1E&center=true&vCenter=true&width=640&height=50&lines=AI+Engineer+%C2%B7+Voice+AI+%26+Agents" alt="AI Engineer · Voice AI &amp; Agents"/>
+  </a>
+</p>
 
 <p align="center">
   <a href="https://aliahmed.work">
@@ -41,9 +45,9 @@
 
 | Role | Where | When |
 |---|---|---|
-| **AI Engineer (Voice AI)** | Skimmy | Sep 2026 → now |
-| **Project Lead Developer** | [CloudOrdinate](https://cloudordinate.com) | Sep 2024 → now |
-| **Co‑founder** | [Purple Store](https://purplestore.com.pk/) | Hijab & fashion e‑commerce |
+| **AI Engineer (Voice AI)** | Skimmy AI | Sep 2026 → now |
+| **Project Lead Developer** | [CloudOrdinate](https://cloudordinate.com) | Sep 2024 → Sep 2026 |
+| **Co-founder** | [Purple Store](https://purplestore.com.pk/) | Jan 2024 → Apr 2026 |
 
 ---
 
@@ -102,7 +106,3 @@
 <p align="center">
   <a href="https://aliahmed.work"><b>📅 Book a 30‑min call</b></a> · <a href="mailto:aliahmedd00019@gmail.com">aliahmedd00019@gmail.com</a>
 </p>
-
-<a href="https://aliahmed.work">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C08A1E,40:8A6214,100:1A1A1A&height=110&section=footer" width="100%"/>
-</a>
