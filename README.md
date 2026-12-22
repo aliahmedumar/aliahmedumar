@@ -16,11 +16,12 @@
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg"><img src="assets/h-work-light.svg" alt="Selected work"></picture></h3>
 
 <p>
+<a href="https://github.com/aliahmedumar/voice-agent-demo"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/work-voice-agent-small-dark.svg"><source media="(max-width: 767px)" srcset="assets/work-voice-agent-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/work-voice-agent-dark.svg"><img src="assets/work-voice-agent-light.svg" alt="Voice Agent Demo: takes a spoken call in the browser, checks a calendar, books the slot and shows how long each reply took. Python, Pipecat, FastAPI, Deepgram, Groq. Open the code." width="820"></picture></a>
 <a href="https://github.com/aliahmedumar/LOGIFLOW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-logiflow-dark.svg"><img src="assets/work-logiflow-light.svg" alt="LogiFlow: freight platform with six LLM tools that read documents, review contracts and flag risk. Next.js, TypeScript, Genkit, Gemini. Open the code." width="408"></picture></a>
 <a href="https://aliahmed.work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-gct-dark.svg"><img src="assets/work-gct-light.svg" alt="Gulf Container Terminal: depot software used every day for tracking, EIRs, gate control, invoicing and reports. Next.js, Node.js, PostgreSQL." width="408"></picture></a>
 </p>
 
-LogiFlow's code is public: [see the six LLM flows](https://github.com/aliahmedumar/LOGIFLOW/tree/main/src/ai/flows). Gulf Container Terminal is private client work. More client projects are on [aliahmed.work](https://aliahmed.work).
+The code is public for the [voice agent](https://github.com/aliahmedumar/voice-agent-demo) and for [LogiFlow's six LLM flows](https://github.com/aliahmedumar/LOGIFLOW/tree/main/src/ai/flows). Gulf Container Terminal is private client work. More client projects are on [aliahmed.work](https://aliahmed.work).
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-experience-dark.svg"><img src="assets/h-experience-light.svg" alt="Experience"></picture></h3>
 

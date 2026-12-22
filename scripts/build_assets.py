@@ -191,6 +191,42 @@ def art_depot(t):
     return "".join(b)
 
 
+def art_voice_agent(t):
+    """The caller's voice turning into a booked slot in a calendar."""
+    b = [f'<rect x="{26 + i * 7}" y="{92 - v / 2}" width="4.5" height="{v}" rx="1" fill="{CORAL}"/>'
+         for i, v in enumerate([12, 46, 70, 58, 24, 8, 40, 64, 52, 30, 60, 78, 44, 18, 34, 26, 10])]
+    b.append(f'<path d="M156 92h34m-8-7l8 7l-8 7" fill="none" stroke="{t["wire"]}" stroke-width="2"/>')
+    b.append(f'<rect x="206" y="24" width="176" height="136" rx="3" fill="{t["box"]}" stroke="{t["ink"]}" stroke-width="1.5"/>')
+    for col, day in enumerate(["Mon", "Tue", "Wed", "Thu"]):
+        x = 214 + col * 41
+        b.append(text(day, x + 18, 46, 14, t["ink"], "medium", "middle"))
+        for row in range(4):
+            y = 56 + row * 25
+            if (col, row) == (1, 1):
+                b.append(f'<g class="book"><rect x="{x}" y="{y}" width="37" height="20" rx="2" fill="{MINT}" stroke="{INK}"/>'
+                         f'<path d="M{x + 12} {y + 10}l5 5l9-10" fill="none" stroke="{INK}" stroke-width="2.2"/></g>')
+            else:
+                taken = (col, row) in {(0, 0), (0, 2), (2, 1), (2, 3), (3, 0)}
+                b.append(f'<rect x="{x}" y="{y}" width="37" height="20" rx="2" fill="{t["line"]}" opacity="{1 if taken else .4}"/>')
+    return "".join(b)
+
+
+VOICE_AGENT = ("Voice Agent Demo", "Python · Pipecat · FastAPI · Deepgram · Groq")
+BOOKING = (".book{transform-box:fill-box;transform-origin:center;animation:book 5s ease-out infinite}"
+           "@keyframes book{0%,20%{transform:scale(0)}28%{transform:scale(1.15)}33%,100%{transform:none}}")
+
+
+def voice_agent_wide(t):
+    w, h, x = 820, 186, 430
+    name, stack = VOICE_AGENT
+    blurb = ["Takes a spoken call in the browser, checks", "a calendar, books the slot and shows how", "long each reply took."]
+    b = [panel(w, h, t), art_voice_agent(t), f'<path d="M408 1V{h - 1}" stroke="{t["line"]}"/>',
+         text(name, x, 45, 21, t["ink"], "head")]
+    b += [text(s, x, 74 + i * 22, 16.5, t["muted"]) for i, s in enumerate(blurb)]
+    b.append(text(stack, x, 158, 15, t["tag"], "medium"))
+    return svg(w, h, f"{name}. {' '.join(blurb)} {stack}.", "".join(b), BOOKING)
+
+
 def project(name, blurb, stack, art, t, style=""):
     w, h = 408, 330
     b = [panel(w, h, t), art(t), f'<path d="M1 184H{w - 1}" stroke="{t["line"]}"/>',
@@ -219,6 +255,10 @@ def main():
             "cert-mcp": certificate(268, "Anthropic", ["Model Context Protocol:", "Advanced Topics"], t),
             "cert-adk": certificate(408, "Google Cloud", ["Engineer AI Agents with", "Agent Development Kit (ADK)"], t),
             "cert-agents": certificate(408, "Hugging Face", ["Hugging Face", "Agents Course"], t),
+            "work-voice-agent": voice_agent_wide(t),
+            "work-voice-agent-small": project(
+                VOICE_AGENT[0], ["Takes a spoken call in the browser, checks a", "calendar, books the slot and times each reply."],
+                VOICE_AGENT[1], art_voice_agent, t, BOOKING),
             "work-logiflow": project(
                 "LogiFlow", ["Freight platform with six LLM tools that read", "documents, review contracts and flag risk."],
                 "Next.js · TypeScript · Genkit · Gemini", art_logiflow, t),
