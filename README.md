@@ -1,108 +1,52 @@
-<!-- Header (click → portfolio) -->
-<h1 align="center">Ali Ahmed</h1>
+<a href="https://aliahmed.work"><img src="assets/header.svg" alt="Ali Ahmed, AI Engineer (Voice AI &amp; Agents). Animation of a phone call: the caller asks to book Tuesday at ten, speech to text, a language model and text to speech run in turn, and the agent says it is booked." width="100%"></a>
 
-<p align="center">
-  <a href="https://aliahmed.work">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=C08A1E&center=true&vCenter=true&width=640&height=50&lines=AI+Engineer+%C2%B7+Voice+AI+%26+Agents" alt="AI Engineer · Voice AI &amp; Agents"/>
-  </a>
+<p>
+<a href="https://aliahmed.work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/aliahmed-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="mailto:aliahmedd00019@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email"></picture></a>
+<a href="https://x.com/AliAhmed9465"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img src="assets/link-x-light.svg" alt="X"></picture></a>
 </p>
 
-<p align="center">
-  <a href="https://aliahmed.work">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=C08A1E&center=true&vCenter=true&width=640&lines=Voice+agents+that+answer%2C+book+%26+route+calls;AI+agents+with+tools%2C+memory+%26+workflows;Python+%C2%B7+Pipecat+%C2%B7+LLMs;STT+%E2%86%92+LLM+%E2%86%92+TTS+%E2%86%92+Telephony" alt="typing"/>
-  </a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-build-dark.svg"><img src="assets/h-build-light.svg" alt="What I build"></picture></h3>
+
+- **Voice agents** that answer the phone, qualify callers, book appointments and route calls in real time
+- **LLM agents** with tool calling, memory and multi-step workflows
+- **The product around them**: APIs, CRM integration, dashboards and web apps
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg"><img src="assets/h-work-light.svg" alt="Selected work"></picture></h3>
+
+<p>
+<a href="https://github.com/aliahmedumar/LOGIFLOW"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-logiflow-dark.svg"><img src="assets/work-logiflow-light.svg" alt="LogiFlow: freight platform with six LLM tools that read documents, review contracts and flag risk. Next.js, TypeScript, Genkit, Gemini. Open the code." width="408"></picture></a>
+<a href="https://aliahmed.work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-gct-dark.svg"><img src="assets/work-gct-light.svg" alt="Gulf Container Terminal: depot software used every day for tracking, EIRs, gate control, invoicing and reports. Next.js, Node.js, PostgreSQL." width="408"></picture></a>
 </p>
 
-<p align="center">
-  <a href="https://aliahmed.work"><img src="https://img.shields.io/badge/Portfolio-C08A1E?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/ali-ahmed-551b2b416/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:aliahmedd00019@gmail.com"><img src="https://img.shields.io/badge/aliahmedd00019%40gmail.com-1A1A1A?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://x.com/AliAhmed9465"><img src="https://img.shields.io/badge/%40AliAhmed9465-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
-  <a href="https://instagram.com/alii.builds"><img src="https://img.shields.io/badge/%40alii.builds-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://github.com/aliahmedumar"><img src="https://komarev.com/ghpvc/?username=aliahmedumar&color=C08A1E&style=for-the-badge&label=VIEWS"/></a>
+LogiFlow's code is public: [see the six LLM flows](https://github.com/aliahmedumar/LOGIFLOW/tree/main/src/ai/flows). Gulf Container Terminal is private client work. More client projects are on [aliahmed.work](https://aliahmed.work).
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-experience-dark.svg"><img src="assets/h-experience-light.svg" alt="Experience"></picture></h3>
+
+| When | Role | What I did |
+|:--|:--|:--|
+| Sep 2026 to now | **AI Engineer (Voice AI)**<br>Skimmy AI | Real-time voice engine of an AI phone agent: speech to text, LLM reasoning, text to speech and telephony |
+| Sep 2024 to Sep 2026 | **Project Lead Developer**<br>CloudOrdinate | Led web and mobile projects in logistics, commerce and wellness from first call to launch |
+| Jan 2024 to Apr 2026 | **Co-founder**<br>Purple Store | Ran the technology side of an online fashion brand |
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-certifications-dark.svg"><img src="assets/h-certifications-light.svg" alt="Certifications"></picture></h3>
+
+<p>
+<a href="https://academy.claude.com/verify/a94025484e11786ee776130643df34db"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-claude-code-dark.svg"><img src="assets/cert-claude-code-light.svg" alt="Claude Code in Action, Anthropic. Verify certificate." width="268"></picture></a>
+<a href="https://academy.claude.com/verify/ab2e4bf5ca983e7b727da6b4aed6c62d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-claude-api-dark.svg"><img src="assets/cert-claude-api-light.svg" alt="Building with the Claude API, Anthropic. Verify certificate." width="268"></picture></a>
+<a href="https://academy.claude.com/verify/518835e95e3a7bd4479c919e49caab96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-mcp-dark.svg"><img src="assets/cert-mcp-light.svg" alt="Model Context Protocol: Advanced Topics, Anthropic. Verify certificate." width="268"></picture></a>
+<a href="https://www.skills.google/public_profiles/ff304f36-4f14-4df0-a7af-1f25c92ce215/badges/30241030"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-adk-dark.svg"><img src="assets/cert-adk-light.svg" alt="Engineer AI Agents with Agent Development Kit (ADK), Google Cloud. Verify certificate." width="408"></picture></a>
+<a href="https://huggingface.co/datasets/agents-course/final-certificates/resolve/main/certificates/aliahmed112/2026-12-10.png"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-agents-dark.svg"><img src="assets/cert-agents-light.svg" alt="Hugging Face Agents Course, Hugging Face. Verify certificate." width="408"></picture></a>
 </p>
 
----
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg"><img src="assets/h-stack-light.svg" alt="Stack"></picture></h3>
 
-### 🎙️ What I build
+| Area | What I use |
+|:--|:--|
+| **Voice** | Pipecat, speech to text, text to speech, VoIP/SIP telephony, turn-taking and interruptions |
+| **Agents** | LLMs, tool calling, multi-agent systems, MCP, Claude API, Google ADK, smolagents |
+| **Languages and web** | Python, TypeScript, Node.js, Next.js, React, PostgreSQL |
+| **Infra** | Docker, AWS |
 
-- **Voice agents**: real-time phone and web agents that answer, qualify, book and route calls
-- **AI agents**: LLM agents with tool calling, memory and multi-step workflows
-- **Real-time voice pipelines**: speech-to-text, LLM reasoning, text-to-speech, telephony, built with **Python** and **Pipecat**
-- **Full-stack products**: web and mobile apps that put AI to work for real businesses
-
-### 🧰 Stack
-
-<a href="https://aliahmed.work">
-  <img src="https://skillicons.dev/icons?i=python,ts,nodejs,react,nextjs,tailwind,postgres,docker,aws&theme=dark"/>
-</a>
-
-`Python` · `Pipecat` · `LLMs` · `AI Agents` · `Tool Calling` · `STT` · `TTS` · `Telephony` · `WebRTC`
-
----
-
-### 💼 Experience
-
-| Role | Where | When |
-|---|---|---|
-| **AI Engineer (Voice AI)** | Skimmy AI | Sep 2026 → now |
-| **Project Lead Developer** | [CloudOrdinate](https://cloudordinate.com) | Sep 2024 → Sep 2026 |
-| **Co-founder** | [Purple Store](https://purplestore.com.pk/) | Jan 2024 → Apr 2026 |
-
----
-
-### 🛠️ Featured work
-
-| Project | What | Stack |
-|---|---|---|
-| **GCT · Gulf Container Terminal** | Depot software: container tracking, EIRs, gate control, invoicing, reports | Next.js · Node.js · PostgreSQL |
-| **Moodzy** | Mood tracking for neurodivergent users | React · Node.js · PostgreSQL |
-| [**Purple Store**](https://purplestore.com.pk/) | Hijab & fashion store (co‑founder) | Odoo |
-
-<details>
-<summary><b>➕ More client builds</b></summary>
-<br/>
-
-| Project | What | Stack |
-|---|---|---|
-| Apogeu | Freight forwarding & customs, Lisbon | PHP · Tailwind |
-| Express Connection | Freight & warehousing, Dubai | PHP · Tailwind |
-| Express Shipping | Freight forwarding & ISO tanks | PHP · Tailwind |
-| Trans Logistikz | Sea freight, ISO tanks, customs | PHP · Tailwind |
-| Trade & Trade | Commodity trading, UAE | PHP · Tailwind |
-| Global Cargo | Sea & air freight, customs | PHP · Tailwind |
-
-</details>
-
-<details>
-<summary><b>💬 What clients say</b></summary>
-<br/>
-
-> “We run the depot on this software every day. EIRs, container tracking and reports sit in one place now, and the gate team picked it up within a day.”
-> - **Rizwan**, GCT
-
-> “Both our sites finally look like the businesses we are. Clients find what they need and enquiries come straight to us.”
-> - **Faizan Nisar**, Express Connection & Express Shipping, Dubai
-
-</details>
-
----
-
-### 📈 Activity
-
-<p align="center">
-  <a href="https://github.com/aliahmedumar">
-    <img src="https://streak-stats.demolab.com?user=aliahmedumar&theme=tokyonight&hide_border=true&ring=C08A1E&fire=C08A1E&currStreakLabel=C08A1E" height="165"/>
-  </a>
-</p>
-
-<a href="https://github.com/aliahmedumar">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aliahmedumar/aliahmedumar/output/snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/aliahmedumar/aliahmedumar/output/snake.svg" width="100%"/>
-  </picture>
-</a>
-
-<p align="center">
-  <a href="https://aliahmed.work"><b>📅 Book a 30‑min call</b></a> · <a href="mailto:aliahmedd00019@gmail.com">aliahmedd00019@gmail.com</a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aliahmedumar/aliahmedumar/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/aliahmedumar/aliahmedumar/output/snake.svg" alt="Animation of a snake eating the squares of my GitHub contribution graph" width="100%"></picture>
